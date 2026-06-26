@@ -18,9 +18,9 @@ export type SectionId =
 export const siteConfig = {
   name: "Meet Shah",
   role: "Marketing Strategist · Creative Director · Founder",
-  location: "Mumbai, India",
-  email: "hello@meetshah.co",
-  phone: "+91 00000 00000",
+  location: "Bangalore, India",
+  email: "m16bshah@gmail.com",
+  phone: "+91 9108157799",
   resumeUrl: "/resume.pdf",
   tagline: "Building brands, campaigns and stories that earn attention.",
   intro:
@@ -95,7 +95,7 @@ export const experiences: Experience[] = [
     company: "Independent",
     role: "Freelance Creative & Marketing Consultant",
     duration: "2023 — 2025",
-    location: "Mumbai",
+    location: "Bangalore",
     description:
       "Worked with founders across D2C, hospitality and SaaS on positioning, campaign creative and launch playbooks.",
     achievements: [
